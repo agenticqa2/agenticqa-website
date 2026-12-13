@@ -21,7 +21,7 @@ href_re = re.compile(r'(?<![\w-])href="([^"]*)"')
 EXPECT = {
   'https://agenticqa.io/', '/?site=ai', '/?site=aiengineering', '/?site=neetjee',
   '/?site=playwrightai', 'https://agenticqa.io/#about', 'https://agenticqa.io/privacy.html',
-  'tel:+919663434422', 'https://wa.me/919663434422', 'mailto:admin@agenticqa.io',
+  'tel:+919663432244', 'https://wa.me/919663432244', 'mailto:admin@agenticqa.io',
   'https://www.youtube.com/@AgenticQA', 'https://www.linkedin.com/in/ganesan-sivaraman/',
 }
 

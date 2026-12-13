@@ -76,7 +76,7 @@ chk "ganesh open-to replaced with organisations line" "grep -q 'Works with organ
 chk "ganesh career timeline roles" "grep -q 'AI Automation Architect' hub/index.html && grep -q 'Symphony Talent' hub/index.html && grep -q 'Harman Connected Services' hub/index.html && grep -q 'First Advantage' hub/index.html"
 chk "moksha career timeline roles" "grep -q 'ePy-Tallent Tech solution' hub/index.html && grep -q 'Automation Engineer' hub/index.html && grep -q 'Co-founder, Director' hub/index.html"
 chk "founder career timelines present" "grep -c 'class=\"timeline career\"' hub/index.html | grep -q '^2$'"
-chk "email/phone/YouTube present on hub" "grep -q ganesh@agenticqa.io hub/index.html && grep -q '+91 96634 34422' hub/index.html && grep -q '@AgenticQA' hub/index.html"
+chk "email/phone/YouTube present on hub" "grep -q ganesh@agenticqa.io hub/index.html && grep -q '+91 96634 32244' hub/index.html && grep -q '@AgenticQA' hub/index.html"
 chk "admin@agenticqa.io in footer of every page" "for f in $PAGES; do grep -q 'mailto:admin@agenticqa.io\">admin@agenticqa.io' \$f || exit 1; done"
 chk "ganesh@ only in hub founder section" "grep -q 'mailto:ganesh@agenticqa.io?subject=Hello' hub/index.html && [ \$(grep -l 'mailto:ganesh@' sites/*/index.html | wc -l) -eq 0 ]"
 echo "== 3a. Hub language ban + order"

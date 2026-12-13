@@ -67,7 +67,7 @@ def page(title, desc, canonical, nav, cta, body, tag="", accent="neural", cta_hr
       </div>
       <div><h4>Sites</h4><ul><li><a href="{HUB}/" data-prod-href="{HUB}/">Agentic QA home</a></li><li><a href="/?site=ai" data-prod-href="{SITES['ai'][0]}/" data-site="ai">AI for Business</a></li><li><a href="/?site=aiengineering" data-prod-href="{SITES['aiengineering'][0]}/" data-site="aiengineering">AI Engineering</a></li><li><a href="/?site=neetjee" data-prod-href="{SITES['neetjee'][0]}/" data-site="neetjee">NEET Prep</a></li><li><a href="/?site=playwrightai" data-prod-href="{SITES['playwrightai'][0]}/" data-site="playwrightai">Playwright + AI</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="{HUB}/#about">About</a></li><li><a href="{HUB}/privacy.html">Privacy</a></li></ul></div>
-      <div><h4>Connect</h4><ul><li><a href="tel:+919663434422">+91 96634 34422</a></li><li><a href="https://wa.me/919663434422" rel="noopener">WhatsApp</a></li><li><a href="mailto:admin@agenticqa.io">admin@agenticqa.io</a></li><li><a href="https://www.youtube.com/@AgenticQA" rel="noopener">YouTube @AgenticQA</a></li><li><a href="https://www.linkedin.com/in/ganesan-sivaraman/" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="tel:+919663432244">+91 96634 32244</a></li><li><a href="https://wa.me/919663432244" rel="noopener">WhatsApp</a></li><li><a href="mailto:admin@agenticqa.io">admin@agenticqa.io</a></li><li><a href="https://www.youtube.com/@AgenticQA" rel="noopener">YouTube @AgenticQA</a></li><li><a href="https://www.linkedin.com/in/ganesan-sivaraman/" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <p class="copy">© <span id="year">2026</span> Agentic QA Technologies LLP · LLPIN: <span style="white-space:nowrap">ACV-7177</span></p>
   </div>
@@ -89,7 +89,7 @@ def contact(eyebrow, heading, text, subject, interests, profiles, button, sid="w
       <h2>{heading}</h2>
       <p class="muted">{text}</p>
       <ul class="links">
-        <li><a href="tel:+919663434422">☎ +91 96634 34422</a> · <a href="https://wa.me/919663434422" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+919663432244">☎ +91 96634 32244</a> · <a href="https://wa.me/919663432244" rel="noopener">WhatsApp</a></li>
         <li><a href="mailto:admin@agenticqa.io?subject={s}">✉ admin@agenticqa.io</a></li>
         <li><a href="https://www.youtube.com/@AgenticQA" rel="noopener">▶ YouTube — @AgenticQA</a></li>
       </ul>
