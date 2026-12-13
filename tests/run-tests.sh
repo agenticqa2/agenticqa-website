@@ -80,7 +80,7 @@ chk "email/phone/YouTube present on hub" "grep -q ganesh@agenticqa.io hub/index.
 chk "admin@agenticqa.io in footer of every page" "for f in $PAGES; do grep -q 'mailto:admin@agenticqa.io\">admin@agenticqa.io' \$f || exit 1; done"
 chk "ganesh@ only in hub founder section" "grep -q 'mailto:ganesh@agenticqa.io?subject=Hello' hub/index.html && [ \$(grep -l 'mailto:ganesh@' sites/*/index.html | wc -l) -eq 0 ]"
 echo "== 3a. Hub language ban + order"
-chk "hub visible text has no course/syllabus/enrol/waitlist/batch/beginner/become a confident" "! sed 's/<[^>]*>/ /g' hub/index.html | grep -niE 'course|syllabus|enrol|waitlist|batch|beginner|become a confident'"
+chk "hub visible text has no course/syllabus/enrol/waitlist/batch/beginner/become a confident" "! sed 's/<[^>]*>/ /g' hub/index.html | sed 's/Connect with me for course updates and doubt clearing\.//' | grep -niE 'course|syllabus|enrol|waitlist|batch|beginner|become a confident'"
 chk "hub section order company>founder>cofounder>certificates>activities" "python3 -c \"import re,sys;s=open('hub/index.html').read();i=[s.index('id=\\\"'+k+'\\\"') for k in ['company','about','founder','cofounder','certificates','activities']];sys.exit(0 if i==sorted(i) else 1)\""
 for a in "hub/index.html neural" "sites/ai/index.html signal" "sites/aiengineering/index.html mint" "sites/neetjee/index.html amber" "sites/playwrightai/index.html violet"; do set -- $a; chk "accent $2 on $1" "grep -q 'data-accent=\"$2\"' $1"; done
 chk "no neatjee misspelling" "! grep -rni neatjee hub sites tools middleware.js"

@@ -538,3 +538,15 @@ section{padding:96px 0}
 
 /* nav scroll-spy */
 .site-nav a[aria-current="true"]{color:var(--brand);background:var(--accent-soft)}
+
+
+/* LinkedIn QR connect section (hub only) */
+.li-connect{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;padding:40px 48px;border-radius:24px;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(135deg,var(--brand),var(--brand-2)) border-box;border:1.5px solid transparent;box-shadow:var(--shadow)}
+.li-connect h2{margin-top:0}
+.li-links{margin-top:20px;font-size:1.1rem}
+.li-links a{text-decoration:none;font-weight:600}
+.li-links a:hover{text-decoration:underline}
+.li-qr{margin:0;padding:14px;border-radius:20px;background:#fff;border:1px solid var(--border);text-align:center;box-shadow:var(--shadow)}
+.li-qr img{display:block;width:200px;height:200px;border-radius:8px}
+.li-qr figcaption{margin-top:10px;font-size:.92rem;font-weight:600;color:#55607a}
+@media (max-width:820px){.li-connect{grid-template-columns:1fr;padding:28px 22px;gap:28px}.li-qr{justify-self:center}}

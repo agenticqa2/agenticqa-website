@@ -316,6 +316,27 @@ hub_body = f'''<section class="hero" id="company">
 ''' + contact("Contact", "Talk to Agentic QA Technologies.", "Tell us what you are looking for — a project, a partnership or a question — and we will reply or set up a quick call.", "Agentic QA enquiry",
   ["AI for Business (agents / consulting)", "AI evaluation / MCP work", "AI Engineering", "NEET Prep", "Playwright + AI", "Partnership / other"],
   ["Company / team", "Working professional", "Student", "Parent", "Other"], "Send enquiry", "enquiry")
+linkedin_connect = '''<section id="linkedin-connect">
+  <div class="wrap">
+    <div class="li-connect reveal">
+      <div>
+        <span class="eyebrow">Connect</span>
+        <h2>Connect with me</h2>
+        <p class="muted">Connect with me for course updates and doubt clearing.</p>
+        <ul class="links li-links">
+          <li><a href="https://www.linkedin.com/in/ganesan-sivaraman/" target="_blank" rel="noopener">linkedin.com/in/ganesan-sivaraman</a></li>
+          <li><a href="https://wa.me/919663432244" rel="noopener">+91 96634 32244</a> (WhatsApp)</li>
+          <li><a href="https://agenticqa.io/">agenticqa.io</a></li>
+        </ul>
+      </div>
+      <figure class="li-qr">
+        <a href="https://www.linkedin.com/in/ganesan-sivaraman/" target="_blank" rel="noopener"><img src="/assets/img/linkedin-qr.png" alt="QR code for Ganesan Sivaraman on LinkedIn" width="200" height="200" loading="lazy" decoding="async"></a>
+        <figcaption>Scan to connect on LinkedIn</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>'''
+hub_body += "\n" + linkedin_connect
 hub_nav = [("#about", "Company"), ("#founder", "Founders"), ("#certificates", "Certificates"), ("#activities", "Activities"), ("#contact", "Talk to Us")]
 write("hub/index.html", page("Agentic QA Technologies LLP — AI-native quality engineering & AI agents", "Agentic QA Technologies LLP: AI-native quality engineering, custom AI agents, LLM evaluation and consulting — with dedicated sites for AI engineering, NEET prep and Playwright + AI.", HUB + "/", hub_nav, "Contact", hub_body))
 
